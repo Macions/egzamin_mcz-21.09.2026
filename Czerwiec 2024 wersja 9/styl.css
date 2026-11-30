@@ -1,0 +1,89 @@
+* {
+	font-family: "Georgia";
+	color: white;
+	margin: 0;
+}
+
+header,
+footer {
+	background-color: maroon;
+	text-align: center;
+	overflow: 2px;
+}
+
+#lewy,
+#srodkowy,
+#prawy {
+	background-color: lightsalmon;
+	height: 527px;
+}
+
+#lewy,
+#prawy {
+	width: 15%;
+}
+
+#srodkowy {
+	width: 70%;
+}
+
+#miniatury {
+	background-color: maroon;
+	height: 70px;
+}
+
+button {
+	background-color: lightsalmon;
+	color: maroon;
+	border: none;
+	font-size: 400%;
+	display: block;
+	margin: auto;
+	padding-top: 210px;
+}
+
+#miniatury img {
+	height: 70px;
+	animation: margin 4s;
+}
+
+@keyframes margin {
+	0% {
+		padding-left: 50px;
+	}
+	100% {
+		padding-left: 0px;
+	}
+}
+
+#srodkowy img {
+	display: block;
+	margin: auto;
+	margin-top: 45px;
+}
+
+#srodkowy img:hover {
+	animation: scale 5s;
+}
+
+@keyframes scale {
+	0% {
+		transform: scale(100%);
+	}
+	100% {
+		transform: scale(120%);
+	}
+}
+
+#lewy {
+	float: left;
+}
+#srodkowy {
+	float: left;
+}
+#prawy {
+	float: right;
+}
+#miniatury {
+	clear: both;
+}
