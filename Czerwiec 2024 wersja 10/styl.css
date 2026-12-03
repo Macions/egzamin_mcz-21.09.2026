@@ -1,0 +1,82 @@
+* {
+	font-family: "Bookman Old Style", serif;
+}
+
+header,
+#banerD {
+	background-color: darkcyan;
+	color: white;
+	width: 50%;
+	height: 100px;
+	letter-spacing: 15px;
+}
+
+footer {
+	background-color: darkcyan;
+	color: white;
+}
+
+main section {
+	background-color: azure;
+	width: 30%;
+	margin: 1%;
+	box-shadow: 4px 4px 8px dimgray;
+}
+
+main section img {
+	width: 100%;
+}
+
+p,
+h2,
+h3 {
+	margin: 15px;
+}
+
+a {
+	color: white;
+}
+
+h5 {
+	background-color: teal;
+	width: 100%;
+	text-align: center;
+	padding: 10px 0px;
+}
+h5:hover {
+	background-color: lightseagreen;
+}
+
+#cytaty article {
+	text-align: center;
+	padding: 30px 0px;
+	font-style: italic;
+}
+
+#cytatD,
+#cytatT {
+	display: none;
+}
+
+header {
+	float: left;
+}
+
+#banerD {
+	float: right;
+}
+
+main {
+	clear: both;
+}
+
+#kartaPrac1,
+#kartaPrac2,
+#kartaPrac3 {
+	float: left;
+}
+
+#cytaty {
+	clear: both;
+	margin: 0 auto;
+}
