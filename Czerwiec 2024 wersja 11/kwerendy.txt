@@ -1,0 +1,7 @@
+SELECT imie, miot FROM swinki WHERE data_ur LIKE "%-07-%";
+
+SELECT DISTINCT s.data_ur, s.miot, r.rasa FROM swinki s JOIN rasy r ON s.rasy_id = r.id WHERE r.id=1;
+
+SELECT imie, cena, opis from swinki where rasy_id=1
+
+SELECT rasa FROM rasy

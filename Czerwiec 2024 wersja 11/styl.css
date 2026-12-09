@@ -1,0 +1,63 @@
+* {
+	font-family: "Helvetica";
+}
+
+header,
+footer {
+	background-color: saddlebrown;
+	color: white;
+	text-align: center;
+	padding: 7px;
+}
+
+menu {
+	background-color: peru;
+	width: 100%;
+	height: 40px;
+	padding-top: 20px;
+	margin: 0;
+}
+
+main {
+	width: 100%;
+	height: 700px;
+	font-size: 120%;
+	overflow: auto;
+}
+
+section#prawy {
+	background-color: peru;
+	color: white;
+	width: 100%;
+	height: 760px;
+}
+
+a {
+	color: #ddd;
+	padding-left: 90px;
+	font-size: 140%;
+	text-decoration: none;
+}
+
+a:hover {
+	color: white;
+}
+
+img {
+	margin: 30px;
+}
+section#lewe {
+	float: left;
+	width: 80%;
+}
+
+section#prawy {
+	float: right;
+	width: 20%;
+}
+footer {
+	clear: both;
+}
+main img {
+	float: left;
+}
