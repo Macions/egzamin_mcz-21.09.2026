@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efekty obrazu</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h2>Efekty na obrazach</h2>
+    </header>
+
+    <section>
+        <img src="pszczola.jpg" alt="pszczoła na fioletowym kwiatku" id="pierwsze"><br>
+        <input type="radio" name="pierwsze" value="blur">Blur<br>
+        <input type="radio" name="pierwsze" value="sepia">Sepia<br>
+        <input type="radio" name="pierwsze" value="negatyw">Negatyw<br>
+        <button onclick="pierwsze()">Zastosuj</button>
+    </section>
+    <section>
+        <img src="pomarancza.jpg" id="drugie" alt="drzewo pomarańczy"><br>
+        <button onclick="drugie()">Kolorowy</button>
+        <button onclick="trzecie()">Czarno-biały</button>
+    </section>
+    <section>
+        <img src="owoce.jpg" alt="Koszt pełen owoców" id="trzecie"><br>
+        <input type="range" name="suwak" id="suwak" min="0" max="100" value="100"><br>
+        <button onclick="czwarte()">Zastosuj</button>
+    </section>
+    <section>
+        <img src="zolw.jpg" alt="Żółw w wodzie" id="czwarte">
+        <input type="range" name="suwak" id="suwakD" min="0" max="250"><br>
+        <button onclick="piate()">Zastosuj</button>
+    </section>
+    <footer>
+        <h2>dsdasd</h2>
+        <p><a href="http://www.css.com/" target="_blank">Zobacz inne efekty obrazu</a></p>
+        <p>Stronę wykonał: Maciej Czarnecki</p>
+    </footer>
+</body>
+
+</html>
